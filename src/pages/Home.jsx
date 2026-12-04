@@ -15,11 +15,23 @@ export default function Home() {
   ];
 
   return (
-    <div className="home-shell min-h-screen bg-mapa-bg text-mapa-dark font-sans antialiased overflow-x-hidden relative">
+    <div className="home-shell holiday-home min-h-screen bg-mapa-bg text-mapa-dark font-sans antialiased overflow-x-hidden relative">
       <Atmosphere />
       <NavBar />
 
-      <section id="mapa" className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 pb-12 pt-6 sm:gap-10 sm:px-8 sm:pb-24 sm:pt-12 lg:grid-cols-12 lg:gap-12">
+      <section id="mapa" className="holiday-hero relative mx-auto grid max-w-7xl grid-cols-1 items-center gap-8 px-4 pb-12 pt-6 sm:gap-10 sm:px-8 sm:pb-24 sm:pt-12 lg:grid-cols-12 lg:gap-12">
+        <div className="holiday-lights" aria-hidden="true">
+          <span /><span /><span /><span /><span /><span /><span /><span /><span />
+        </div>
+        <div className="holiday-snowfall" aria-hidden="true">
+          <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+          <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+          <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+          <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
+        </div>
+        <span className="holiday-snowflake holiday-snowflake-one" aria-hidden="true">❄</span>
+        <span className="holiday-snowflake holiday-snowflake-two" aria-hidden="true">✦</span>
+
         <div className="space-y-6 animate-in fade-in slide-in-from-left-12 duration-1000 fill-mode-forwards sm:col-span-1 sm:space-y-8 lg:col-span-7">
           <span className="inline-block rounded-full border-3 border-mapa-dark bg-mapa-green px-3 py-2 text-center text-[10px] font-black uppercase tracking-wide text-mapa-dark shadow-[3px_3px_0px_0px_#121212] sm:px-6 sm:py-2.5 sm:text-sm sm:tracking-wider">
             DESCUBRA A CIDADE POR OUTRO ÂNGULO
@@ -45,7 +57,7 @@ export default function Home() {
         </div>
 
         <div className="relative z-10 flex w-full justify-center animate-in fade-in zoom-in-75 duration-1000 delay-300 fill-mode-forwards lg:col-span-5 lg:justify-end">
-          <div className="relative flex aspect-square w-full max-w-[21rem] items-center justify-center rounded-[2rem] border-4 border-mapa-dark bg-mapa-yellow p-3 shadow-[6px_6px_0px_0px_#121212] sm:max-w-lg sm:rounded-[56px] sm:p-8 sm:shadow-[12px_12px_0px_0px_#121212] md:p-10">
+          <div className="holiday-card relative flex aspect-square w-full max-w-[21rem] items-center justify-center rounded-[2rem] border-4 border-mapa-dark bg-mapa-yellow p-3 shadow-[6px_6px_0px_0px_#121212] sm:max-w-lg sm:rounded-[56px] sm:p-8 sm:shadow-[12px_12px_0px_0px_#121212] md:p-10">
             <div className="flex h-full w-full items-center justify-center overflow-hidden rounded-[1.5rem] border-4 border-mapa-dark bg-white p-3 sm:rounded-[36px] sm:p-4">
               <img
                 src="/cidade.png"

@@ -134,6 +134,149 @@
   background: var(--color-mapa-green);
 }
 
+.holiday-home {
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(255, 255, 255, 0.9) 0 2px, transparent 3px),
+    radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.8) 0 2px, transparent 3px),
+    linear-gradient(rgba(18, 18, 18, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 18, 18, 0.045) 1px, transparent 1px),
+    radial-gradient(circle at 12% 18%, rgba(254, 192, 1, 0.2), transparent 20rem),
+    radial-gradient(circle at 88% 36%, rgba(110, 209, 234, 0.2), transparent 23rem),
+    var(--color-mapa-bg);
+  background-size: 180px 180px, 220px 220px, 42px 42px, 42px 42px, auto, auto, auto;
+}
+
+.holiday-hero {
+  isolation: isolate;
+}
+
+.holiday-lights {
+  position: absolute;
+  z-index: -1;
+  top: 0.75rem;
+  left: 8%;
+  right: 8%;
+  height: 1.75rem;
+  border-top: 2px solid rgba(13, 59, 37, 0.45);
+  border-radius: 50%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.holiday-lights span {
+  width: 0.65rem;
+  height: 0.85rem;
+  margin-top: 0.15rem;
+  border: 2px solid var(--color-mapa-dark);
+  border-radius: 50% 50% 45% 45%;
+  background: #d92736;
+  box-shadow: 0 0 10px rgba(217, 39, 54, 0.45);
+}
+
+.holiday-lights span:nth-child(even) {
+  background: #0d7a43;
+  box-shadow: 0 0 10px rgba(13, 122, 67, 0.45);
+}
+
+.holiday-lights span:nth-child(3n) {
+  background: var(--color-mapa-yellow);
+  box-shadow: 0 0 10px rgba(254, 192, 1, 0.55);
+}
+
+.holiday-snowfall {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.holiday-snowfall span {
+  position: absolute;
+  top: -1.5rem;
+  left: var(--snow-left);
+  color: #1c5cb0;
+  font-size: var(--snow-size);
+  opacity: 0.7;
+  animation: holiday-snowfall var(--snow-duration) linear var(--snow-delay) infinite;
+}
+
+.holiday-snowfall span:nth-child(1) { --snow-left: 7%; --snow-size: 1rem; --snow-duration: 8s; --snow-delay: -1s; }
+.holiday-snowfall span:nth-child(2) { --snow-left: 19%; --snow-size: 1.5rem; --snow-duration: 11s; --snow-delay: -7s; }
+.holiday-snowfall span:nth-child(3) { --snow-left: 31%; --snow-size: 0.85rem; --snow-duration: 9s; --snow-delay: -4s; }
+.holiday-snowfall span:nth-child(4) { --snow-left: 43%; --snow-size: 1.25rem; --snow-duration: 12s; --snow-delay: -9s; }
+.holiday-snowfall span:nth-child(5) { --snow-left: 55%; --snow-size: 0.9rem; --snow-duration: 8.5s; --snow-delay: -3s; }
+.holiday-snowfall span:nth-child(6) { --snow-left: 67%; --snow-size: 1.4rem; --snow-duration: 10s; --snow-delay: -6s; }
+.holiday-snowfall span:nth-child(7) { --snow-left: 78%; --snow-size: 0.9rem; --snow-duration: 12s; --snow-delay: -10s; }
+.holiday-snowfall span:nth-child(8) { --snow-left: 89%; --snow-size: 1.2rem; --snow-duration: 9.5s; --snow-delay: -2s; }
+.holiday-snowfall span:nth-child(9) { --snow-left: 96%; --snow-size: 0.8rem; --snow-duration: 11s; --snow-delay: -5s; }
+.holiday-snowfall span:nth-child(10) { --snow-left: 25%; --snow-size: 0.75rem; --snow-duration: 10.5s; --snow-delay: -8s; }
+.holiday-snowfall span:nth-child(11) { --snow-left: 13%; --snow-size: 0.8rem; --snow-duration: 10s; --snow-delay: -6s; }
+.holiday-snowfall span:nth-child(12) { --snow-left: 24%; --snow-size: 1.1rem; --snow-duration: 12s; --snow-delay: -2s; }
+.holiday-snowfall span:nth-child(13) { --snow-left: 36%; --snow-size: 0.75rem; --snow-duration: 8.5s; --snow-delay: -7s; }
+.holiday-snowfall span:nth-child(14) { --snow-left: 48%; --snow-size: 1.4rem; --snow-duration: 11s; --snow-delay: -5s; }
+.holiday-snowfall span:nth-child(15) { --snow-left: 61%; --snow-size: 0.85rem; --snow-duration: 9s; --snow-delay: -9s; }
+.holiday-snowfall span:nth-child(16) { --snow-left: 72%; --snow-size: 1.1rem; --snow-duration: 12s; --snow-delay: -3s; }
+.holiday-snowfall span:nth-child(17) { --snow-left: 83%; --snow-size: 0.75rem; --snow-duration: 9.5s; --snow-delay: -8s; }
+.holiday-snowfall span:nth-child(18) { --snow-left: 92%; --snow-size: 1.35rem; --snow-duration: 10.5s; --snow-delay: -4s; }
+.holiday-snowfall span:nth-child(19) { --snow-left: 4%; --snow-size: 1rem; --snow-duration: 11.5s; --snow-delay: -10s; }
+.holiday-snowfall span:nth-child(20) { --snow-left: 56%; --snow-size: 0.8rem; --snow-duration: 8s; --snow-delay: -1s; }
+
+.holiday-snowflake {
+  position: absolute;
+  z-index: -1;
+  color: #1c5cb0;
+  opacity: 0.75;
+  animation: holiday-drift 5s ease-in-out infinite;
+}
+
+.holiday-snowflake-one {
+  top: 22%;
+  right: 45%;
+  font-size: 2rem;
+}
+
+.holiday-snowflake-two {
+  right: 2%;
+  bottom: 12%;
+  color: #d92736;
+  font-size: 2.5rem;
+  animation-delay: -2s;
+}
+
+.holiday-card::before,
+.holiday-card::after {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: -0.75rem;
+  width: 1.35rem;
+  height: 1.35rem;
+  border: 3px solid var(--color-mapa-dark);
+  border-radius: 50%;
+  box-shadow: 2px 2px 0 var(--color-mapa-dark);
+}
+
+.holiday-card::before {
+  left: 12%;
+  background: #d92736;
+}
+
+.holiday-card::after {
+  right: 12%;
+  background: #0d7a43;
+}
+
+@keyframes holiday-drift {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(10px) rotate(12deg); }
+}
+
+@keyframes holiday-snowfall {
+  from { transform: translate3d(0, -2rem, 0) rotate(0deg); }
+  to { transform: translate3d(var(--snow-drift, 1.5rem), 85vh, 0) rotate(360deg); }
+}
+
 @media (max-width: 640px) {
 
   .home-route-one,
@@ -144,5 +287,26 @@
 
   .home-orbit-orange {
     right: -19rem;
+  }
+
+  .holiday-lights {
+    left: 4%;
+    right: 4%;
+  }
+
+  .holiday-lights span {
+    width: 0.5rem;
+    height: 0.7rem;
+  }
+
+  .holiday-snowflake-one {
+    top: 35%;
+    right: 2%;
+    font-size: 1.5rem;
+  }
+
+  .holiday-snowflake-two {
+    bottom: 4%;
+    font-size: 1.75rem;
   }
 }
