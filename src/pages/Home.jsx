@@ -1,5 +1,6 @@
 import React from 'react';
 import Atmosphere from '../components/Atmosphere';
+import HolidaySnowfall from '../components/HolidaySnowfall';
 import NavBar from '../components/NavBar';
 
 function scrollToTrails() {
@@ -23,12 +24,7 @@ export default function Home() {
         <div className="holiday-lights" aria-hidden="true">
           <span /><span /><span /><span /><span /><span /><span /><span /><span />
         </div>
-        <div className="holiday-snowfall" aria-hidden="true">
-          <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
-          <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
-          <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
-          <span>❄</span><span>❄</span><span>❄</span><span>❄</span><span>❄</span>
-        </div>
+        <HolidaySnowfall />
         <span className="holiday-snowflake holiday-snowflake-one" aria-hidden="true">❄</span>
         <span className="holiday-snowflake holiday-snowflake-two" aria-hidden="true">✦</span>
 

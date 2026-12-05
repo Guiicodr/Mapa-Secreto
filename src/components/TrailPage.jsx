@@ -3,6 +3,7 @@ import NavBar from './NavBar';
 import Map from './Map';
 import PlaceCard from './PlaceCard';
 import Atmosphere from './Atmosphere';
+import HolidaySnowfall from './HolidaySnowfall';
 import { submitSuggestion } from '../services/suggestions';
 
 export default function TrailPage({ eyebrow, title, highlight, description, accent, places, motif, note, count }) {
@@ -48,6 +49,7 @@ export default function TrailPage({ eyebrow, title, highlight, description, acce
     return (
         <div className="home-shell min-h-screen bg-mapa-bg text-mapa-dark font-sans antialiased overflow-x-hidden relative">
             <Atmosphere />
+            <HolidaySnowfall className="holiday-snowfall-trails" />
             <NavBar />
             <main className="max-w-7xl mx-auto px-4 sm:px-8 pt-6 sm:pt-10 pb-16 sm:pb-24">
                 <button type="button" onClick={() => { window.location.hash = ''; }} className="font-black text-sm uppercase tracking-widest text-mapa-blue hover:text-mapa-orange transition-colors mb-10 cursor-pointer">← voltar para o mapa</button>
