@@ -9,8 +9,8 @@ function scrollToTrails() {
 
 export default function Home() {
   const trilhas = [
-    { id: 'ferias-recesso', hash: 'ferias-recesso', nome: 'Lugares para passar as férias e o recesso de fim de ano', achados: '4 achados', bg: 'bg-mapa-holiday-purple', text: 'text-white' },
-    { id: 'festas', hash: 'festas', nome: 'Lugares para visitar nas festas de fim de ano', achados: '6 achados', bg: 'bg-mapa-holiday-red', text: 'text-white' },
+    { id: 'ferias-recesso', hash: 'ferias-recesso', nome: 'Férias e recesso', achados: '4 achados', bg: 'bg-mapa-holiday-purple', text: 'text-white' },
+    { id: 'festas', hash: 'festas', nome: 'Festas de fim de ano', achados: '6 achados', bg: 'bg-mapa-holiday-red', text: 'text-white' },
     { id: 'comer', hash: 'comer', nome: 'Comer', achados: '7 achados', bg: 'bg-mapa-orange', text: 'text-mapa-dark' },
     { id: 'beber', hash: 'beber', nome: 'Beber', achados: '6 achados', bg: 'bg-mapa-blue', text: 'text-white' },
     { id: 'ver', hash: 'ver', nome: 'Ver', achados: '9 achados', bg: 'bg-mapa-green', text: 'text-mapa-dark' },
