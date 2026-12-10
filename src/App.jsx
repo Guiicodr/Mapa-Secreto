@@ -4,8 +4,17 @@ import Comer from './pages/Comer';
 import Beber from './pages/Beber';
 import Ver from './pages/Ver';
 import Ouvir from './pages/Ouvir';
+import Festas from './pages/Festas';
+import FeriasRecesso from './pages/FeriasRecesso';
 
-const pages = { comer: <Comer />, beber: <Beber />, ver: <Ver />, ouvir: <Ouvir /> };
+const pages = {
+  comer: <Comer />,
+  beber: <Beber />,
+  ver: <Ver />,
+  ouvir: <Ouvir />,
+  festas: <Festas />,
+  'ferias-recesso': <FeriasRecesso />,
+};
 const scrollTargets = { 'mapa-cards': 'funciona', 'quem-somos': 'quem-somos' };
 const validHashes = new Set(['', 'home', 'mapa', ...Object.keys(scrollTargets), ...Object.keys(pages)]);
 

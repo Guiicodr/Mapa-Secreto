@@ -1,7 +1,7 @@
 import React from 'react';
 
 export default function NavBar() {
-    const trailPages = ['comer', 'beber', 'ver', 'ouvir'];
+    const trailPages = ['comer', 'beber', 'ver', 'ouvir', 'festas', 'ferias-recesso'];
     const isTrailPage = trailPages.includes(window.location.hash.slice(1));
 
     const handleAboutClick = (event) => {

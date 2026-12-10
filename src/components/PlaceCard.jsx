@@ -1,6 +1,8 @@
 import React from 'react';
 
-export default function PlaceCard({ nome, bairro, categoria, descricao, preco, onSelect, selecionado }) {
+export default function PlaceCard({ nome, bairro, categoria, descricao, preco, endereco, mapUrl, infoUrl, infoLabel, onSelect, selecionado }) {
+  const googleMapsUrl = mapUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${nome}, ${endereco || bairro}, São Paulo`)}`;
+
   return (
     <article className={`bg-white border-3 border-mapa-dark rounded-3xl p-6 shadow-[5px_5px_0px_0px_#121212] hover:shadow-[8px_8px_0px_0px_#121212] hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between ${selecionado ? 'ring-4 ring-mapa-yellow' : ''}`}>
       <div>
@@ -26,6 +28,16 @@ export default function PlaceCard({ nome, bairro, categoria, descricao, preco, o
       <button type="button" onClick={onSelect} className="w-full bg-mapa-orange hover:bg-opacity-90 text-white font-extrabold py-3 px-4 rounded-2xl border-2 border-mapa-dark shadow-[3px_3px_0px_0px_#121212] active:translate-y-0.5 active:shadow-[1px_1px_0px_0px_#121212] transition-all text-xs uppercase tracking-wider cursor-pointer">
         {selecionado ? 'Local selecionado' : 'Ver detalhes'}
       </button>
+      <div className="mt-3 flex flex-wrap gap-3 text-xs font-black uppercase tracking-wide">
+        <a href={googleMapsUrl} target="_blank" rel="noreferrer" className="text-mapa-blue underline underline-offset-2 hover:text-mapa-orange">
+          Google Maps ↗
+        </a>
+        {infoUrl && (
+          <a href={infoUrl} target="_blank" rel="noreferrer" className="text-mapa-blue underline underline-offset-2 hover:text-mapa-orange">
+            {infoLabel || 'Mais informações'} ↗
+          </a>
+        )}
+      </div>
     </article>
   );
 }

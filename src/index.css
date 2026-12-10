@@ -10,6 +10,8 @@
   --color-mapa-dark: #121212;
   --color-mapa-dark-green: #0d3b25;
   --color-mapa-bg: #FAF8F5;
+  --color-mapa-holiday-red: #B4233B;
+  --color-mapa-holiday-purple: #6A4C93;
 }
 
 @keyframes float {

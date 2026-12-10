@@ -1,10 +1,11 @@
 # Mapa Secreto 🗺️
 
-Uma curadoria colaborativa de lugares especiais em São Paulo e região. Explore quatro trilhas — **Comer, Beber, Ver e Ouvir** — e descubra pequenos comércios, espaços culturais e cantos escondidos da cidade.
+Uma curadoria colaborativa de lugares especiais em São Paulo e região. Explore seis trilhas — **Comer, Beber, Ver, Ouvir, Festas de fim de ano e Férias e recesso** — e descubra pequenos comércios, espaços culturais e cantos escondidos da cidade.
 
 ## ✨ Funcionalidades
 
 - Exploração de lugares por trilha e categoria.
+- Trilhas sazonais com sugestões para as festas de fim de ano e o recesso.
 - Mapa interativo com localização dos estabelecimentos.
 - Informações sobre bairros, endereços e faixas de preço.
 - Acesso à localização pelo Google Maps.

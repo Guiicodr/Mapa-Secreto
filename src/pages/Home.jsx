@@ -9,10 +9,12 @@ function scrollToTrails() {
 
 export default function Home() {
   const trilhas = [
-    { id: 1, nome: 'Comer', achados: '7 achados', bg: 'bg-mapa-orange' },
-    { id: 2, nome: 'Beber', achados: '6 achados', bg: 'bg-mapa-blue' },
-    { id: 3, nome: 'Ver', achados: '9 achados', bg: 'bg-mapa-green' },
-    { id: 4, nome: 'Ouvir', achados: '7 achados', bg: 'bg-mapa-cyan' },
+    { id: 'ferias-recesso', hash: 'ferias-recesso', nome: 'Lugares para passar as férias e o recesso de fim de ano', achados: '4 achados', bg: 'bg-mapa-holiday-purple', text: 'text-white' },
+    { id: 'festas', hash: 'festas', nome: 'Lugares para visitar nas festas de fim de ano', achados: '6 achados', bg: 'bg-mapa-holiday-red', text: 'text-white' },
+    { id: 'comer', hash: 'comer', nome: 'Comer', achados: '7 achados', bg: 'bg-mapa-orange', text: 'text-mapa-dark' },
+    { id: 'beber', hash: 'beber', nome: 'Beber', achados: '6 achados', bg: 'bg-mapa-blue', text: 'text-white' },
+    { id: 'ver', hash: 'ver', nome: 'Ver', achados: '9 achados', bg: 'bg-mapa-green', text: 'text-mapa-dark' },
+    { id: 'ouvir', hash: 'ouvir', nome: 'Ouvir', achados: '7 achados', bg: 'bg-mapa-cyan', text: 'text-mapa-dark' },
   ];
 
   return (
@@ -39,7 +41,7 @@ export default function Home() {
           </h1>
 
           <p className="max-w-xl text-[15px] font-bold leading-relaxed text-gray-800 sm:text-lg lg:text-xl">
-            Uma curadoria de lugares especiais em São Paulo e região. Explore nossas trilhas e descubra novos cantos para comer, beber, ver e ouvir.
+            Uma curadoria de lugares especiais em São Paulo e região. Explore nossas trilhas para comer, beber, ver, ouvir e aproveitar as festas e as férias.
           </p>
 
           <div className="flex flex-col items-stretch gap-3 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6 sm:pt-4">
@@ -47,7 +49,7 @@ export default function Home() {
               Explorar a cidade
             </button>
             <span className="text-center text-xs font-black uppercase tracking-widest text-gray-600 sm:text-left sm:text-sm">
-              4 trilhas para descobrir
+              6 trilhas para descobrir
             </span>
           </div>
         </div>
@@ -80,19 +82,19 @@ export default function Home() {
       <section id="funciona" className="w-full bg-mapa-dark-green px-4 py-12 text-white sm:px-8 sm:py-24">
         <div className="mx-auto max-w-7xl space-y-8 sm:space-y-16">
           <h2 className="max-w-2xl text-[clamp(1.75rem,7vw,3rem)] font-black leading-tight tracking-tight animate-in fade-in slide-in-from-bottom-8 duration-700 sm:text-5xl lg:text-6xl">
-            Quatro trilhas, uma cidade inteira escondida.
+            Seis trilhas, uma cidade inteira escondida.
           </h2>
 
-          <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
             {trilhas.map((trilha, index) => (
               <button
                 key={trilha.id}
                 type="button"
-                onClick={() => { window.location.hash = trilha.nome.toLowerCase(); }}
+                onClick={() => { window.location.hash = trilha.hash; }}
                 style={{ animationDelay: `${(index + 1) * 150}ms` }}
-                className={`${trilha.bg} flex min-h-36 flex-col justify-between rounded-2xl border-3 border-mapa-dark p-4 text-left text-mapa-dark shadow-[4px_4px_0px_0px_#121212] transition-all focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-mapa-yellow sm:h-48 sm:rounded-3xl sm:border-4 sm:p-8 sm:shadow-[5px_5px_0px_0px_#121212] sm:hover:-translate-y-2 sm:hover:scale-105`}
+                className={`${trilha.bg} ${trilha.text} flex min-h-36 flex-col justify-between rounded-2xl border-3 border-mapa-dark p-4 text-left shadow-[4px_4px_0px_0px_#121212] transition-all focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-mapa-yellow sm:min-h-48 sm:rounded-3xl sm:border-4 sm:p-8 sm:shadow-[5px_5px_0px_0px_#121212] sm:hover:-translate-y-2 sm:hover:scale-105`}
               >
-                <h3 className="text-2xl font-black leading-none sm:text-4xl">{trilha.nome}</h3>
+                <h3 className="text-xl font-black leading-tight sm:text-2xl">{trilha.nome}</h3>
                 <span className="text-[10px] font-black uppercase tracking-wide opacity-90 sm:text-sm sm:tracking-wider">
                   {trilha.achados}
                 </span>

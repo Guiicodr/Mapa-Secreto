@@ -12,9 +12,9 @@ export default function TrailPage({ eyebrow, title, highlight, description, acce
     const [suggestionError, setSuggestionError] = React.useState('');
     const [submittingSuggestion, setSubmittingSuggestion] = React.useState(false);
     const [mapOpen, setMapOpen] = React.useState(false);
-    const accentText = { 'bg-mapa-orange': 'text-mapa-orange', 'bg-mapa-blue': 'text-mapa-blue', 'bg-mapa-green': 'text-mapa-green', 'bg-mapa-cyan': 'text-mapa-cyan' }[accent];
-    const accentBorder = { 'bg-mapa-orange': 'border-mapa-orange', 'bg-mapa-blue': 'border-mapa-blue', 'bg-mapa-green': 'border-mapa-green', 'bg-mapa-cyan': 'border-mapa-cyan' }[accent];
-    const suggestionText = { 'bg-mapa-orange': 'text-white', 'bg-mapa-blue': 'text-white', 'bg-mapa-green': 'text-mapa-dark', 'bg-mapa-cyan': 'text-mapa-dark' }[accent];
+    const accentText = { 'bg-mapa-orange': 'text-mapa-orange', 'bg-mapa-blue': 'text-mapa-blue', 'bg-mapa-green': 'text-mapa-green', 'bg-mapa-cyan': 'text-mapa-cyan', 'bg-mapa-holiday-red': 'text-mapa-holiday-red', 'bg-mapa-holiday-purple': 'text-mapa-holiday-purple' }[accent];
+    const accentBorder = { 'bg-mapa-orange': 'border-mapa-orange', 'bg-mapa-blue': 'border-mapa-blue', 'bg-mapa-green': 'border-mapa-green', 'bg-mapa-cyan': 'border-mapa-cyan', 'bg-mapa-holiday-red': 'border-mapa-holiday-red', 'bg-mapa-holiday-purple': 'border-mapa-holiday-purple' }[accent];
+    const suggestionText = { 'bg-mapa-orange': 'text-white', 'bg-mapa-blue': 'text-white', 'bg-mapa-green': 'text-mapa-dark', 'bg-mapa-cyan': 'text-mapa-dark', 'bg-mapa-holiday-red': 'text-white', 'bg-mapa-holiday-purple': 'text-white' }[accent];
 
     const scrollToSuggestion = () => {
         document.getElementById('sugerir-lugar')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -94,7 +94,7 @@ export default function TrailPage({ eyebrow, title, highlight, description, acce
                             <div className="flex items-center justify-between gap-3 mb-4"><div><p className="text-xs font-black uppercase tracking-widest">Seu próximo achado</p><h2 className="text-3xl font-black leading-tight">{selectedPlace.nome}</h2></div><span className="text-3xl" aria-hidden="true">✦</span></div>
                             <div className="bg-white border-3 border-mapa-dark rounded-2xl overflow-hidden"><Map places={places} selectedPlace={selectedPlace} /></div>
                             <p className="font-bold text-sm mt-4">{selectedPlace.endereco}</p>
-                            <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${selectedPlace.nome}, ${selectedPlace.endereco}, São Paulo`)}`} target="_blank" rel="noreferrer" className="inline-flex mt-3 bg-mapa-dark text-white px-5 py-3 rounded-xl border-2 border-mapa-dark font-black text-xs uppercase tracking-wider hover:bg-mapa-blue transition-colors">Abrir no Google Maps ↗</a>
+                            <a href={selectedPlace.mapUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${selectedPlace.nome}, ${selectedPlace.endereco}, São Paulo`)}`} target="_blank" rel="noreferrer" className="inline-flex mt-3 bg-mapa-dark text-white px-5 py-3 rounded-xl border-2 border-mapa-dark font-black text-xs uppercase tracking-wider hover:bg-mapa-blue transition-colors">Abrir no Google Maps ↗</a>
                         </div>
                         <article className="bg-white border-4 border-mapa-dark rounded-3xl p-6 shadow-[7px_7px_0px_0px_#121212] animate-in fade-in slide-in-from-right-5 duration-500 lg:absolute lg:left-[calc(100%+1rem)] lg:top-8 lg:w-64 xl:w-72">
                             <p className={`text-xs font-black uppercase tracking-widest ${accentText}`}>{selectedPlace.categoria}</p>
@@ -156,7 +156,7 @@ export default function TrailPage({ eyebrow, title, highlight, description, acce
                             <h2 className="mt-1 text-2xl font-black">{selectedPlace.nome}</h2>
                             <p className="mt-2 text-sm font-bold leading-relaxed">{selectedPlace.descricao}</p>
                             <p className="mt-2 text-sm font-bold">{selectedPlace.endereco}</p>
-                            <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${selectedPlace.nome}, ${selectedPlace.endereco}, São Paulo`)}`} target="_blank" rel="noreferrer" className="inline-flex mt-3 bg-mapa-dark text-white px-4 py-2.5 rounded-xl border-2 border-mapa-dark font-black text-xs uppercase tracking-wider hover:bg-mapa-blue transition-colors">Abrir no Google Maps ↗</a>
+                            <a href={selectedPlace.mapUrl || `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${selectedPlace.nome}, ${selectedPlace.endereco}, São Paulo`)}`} target="_blank" rel="noreferrer" className="inline-flex mt-3 bg-mapa-dark text-white px-4 py-2.5 rounded-xl border-2 border-mapa-dark font-black text-xs uppercase tracking-wider hover:bg-mapa-blue transition-colors">Abrir no Google Maps ↗</a>
                         </div>
                         <div className="min-h-0 flex-1 overflow-hidden rounded-2xl border-3 border-mapa-dark bg-white">
                             <Map places={places} selectedPlace={selectedPlace} />
